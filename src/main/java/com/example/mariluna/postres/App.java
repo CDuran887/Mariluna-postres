@@ -1,10 +1,12 @@
 package com.example.mariluna.postres;
 import com.example.mariluna.postres.Entidades.Administrador;
 import com.example.mariluna.postres.Entidades.Producto;
+import com.example.mariluna.postres.Entidades.Reseña;
 import com.example.mariluna.postres.Entidades.Cliente;
 import com.example.mariluna.postres.Entidades.Pedido;
 
 import java.util.ArrayList;
+import java.time.LocalDate;
 
 public class App {
     public static void main(String[] args) {
@@ -84,5 +86,13 @@ public class App {
 
         // Asociamos el pedido al cliente
         cliente1.agregarPedido(pedido1);
+
+        //Creamos Resena
+        Reseña reseña1 = new Reseña(1, "Deliciosos pasteles", 5, LocalDate.of(2026, 4, 1));
+
+        // Mostramos la resena
+       reseña1.mostrarResena();
+
+
     }
 }
